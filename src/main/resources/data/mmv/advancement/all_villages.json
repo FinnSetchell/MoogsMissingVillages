@@ -1,0 +1,84 @@
+{
+  "parent": "mmv:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:emerald"
+    },
+    "title": {
+      "translate": "advancements.mmv.all_villages.title",
+      "fallback": "Missing no more"
+    },
+    "description": {
+      "translate": "advancements.mmv.all_villages.description",
+      "fallback": "Discover all three Missing Villages"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "village_jungle": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mmv:village_jungle"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "village_swamp": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mmv:village_swamp"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "village_dark_forest": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": [
+                "mmv:village_dark_forest"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "village_jungle"
+    ],
+    [
+      "village_swamp"
+    ],
+    [
+      "village_dark_forest"
+    ]
+  ],
+  "rewards": {
+    "experience": 100
+  }
+}
