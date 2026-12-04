@@ -2,7 +2,7 @@
 
 ---
 
-## [2.2.1]
+## [2.3.0]
 
 ### Added
 - Cartographer chests in jungle, swamp and dark forest villages can now hold maps to the other two kinds of village, and house chests sometimes hold one too
