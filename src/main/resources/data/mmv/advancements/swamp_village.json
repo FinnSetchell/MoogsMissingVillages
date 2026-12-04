@@ -1,0 +1,41 @@
+{
+  "parent": "mmv:root",
+  "display": {
+    "icon": {
+      "item": "minecraft:lily_pad",
+      "id": "minecraft:lily_pad"
+    },
+    "title": {
+      "translate": "advancements.mmv.swamp_village.title",
+      "fallback": "Bog standard"
+    },
+    "description": {
+      "translate": "advancements.mmv.swamp_village.description",
+      "fallback": "Discover a Swamp Village"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "village_swamp": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mmv:village_swamp",
+            "structures": [
+              "mmv:village_swamp"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "village_swamp"
+    ]
+  ]
+}

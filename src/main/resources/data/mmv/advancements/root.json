@@ -1,0 +1,69 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:bell",
+      "id": "minecraft:bell"
+    },
+    "title": {
+      "translate": "advancements.mmv.root.title",
+      "fallback": "Moog's Missing Villages"
+    },
+    "description": {
+      "translate": "advancements.mmv.root.description",
+      "fallback": "Discover one of Moog's Missing Villages"
+    },
+    "background": "minecraft:textures/gui/advancements/backgrounds/husbandry.png",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "village_jungle": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mmv:village_jungle",
+            "structures": [
+              "mmv:village_jungle"
+            ]
+          }
+        }
+      }
+    },
+    "village_swamp": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mmv:village_swamp",
+            "structures": [
+              "mmv:village_swamp"
+            ]
+          }
+        }
+      }
+    },
+    "village_dark_forest": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "location": {
+            "structure": "mmv:village_dark_forest",
+            "structures": [
+              "mmv:village_dark_forest"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "village_jungle",
+      "village_swamp",
+      "village_dark_forest"
+    ]
+  ]
+}

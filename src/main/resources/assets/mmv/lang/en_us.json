@@ -8,5 +8,17 @@
   "mmv.modrinth": "Modrinth",
   "filled_map.mmv.swamp_village_map": "Swamp Village Map",
   "filled_map.mmv.jungle_village_map": "Jungle Village Map",
-  "filled_map.mmv.dark_forest_village_map": "Dark Forest Village Map"
+  "filled_map.mmv.dark_forest_village_map": "Dark Forest Village Map",
+  "advancements.mmv.root.title": "Moog's Missing Villages",
+  "advancements.mmv.root.description": "Discover one of Moog's Missing Villages",
+  "advancements.mmv.jungle_village.title": "Jungle bells",
+  "advancements.mmv.jungle_village.description": "Discover a Jungle Village",
+  "advancements.mmv.swamp_village.title": "Bog standard",
+  "advancements.mmv.swamp_village.description": "Discover a Swamp Village",
+  "advancements.mmv.dark_forest_village.title": "Kept in the dark",
+  "advancements.mmv.dark_forest_village.description": "Discover a Dark Forest Village",
+  "advancements.mmv.church.title": "Pew pew",
+  "advancements.mmv.church.description": "Open the chest in a Dark Forest Village's church",
+  "advancements.mmv.all_villages.title": "Missing no more",
+  "advancements.mmv.all_villages.description": "Discover all three Missing Villages"
 }
