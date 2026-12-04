@@ -6,6 +6,7 @@
 
 ### Added
 - Cartographer chests in jungle, swamp and dark forest villages can now hold maps to the other two kinds of village, and house chests sometimes hold one too
+- Added advancements for finding the Jungle, Swamp and Dark Forest villages, opening the Dark Forest church chest and discovering all three
 
 ### Fixed
 - Fixed the mod not loading on NeoForge 1.20.5
@@ -13,7 +14,7 @@
 
 ### Changed
 - The spawner at the bottom of the dark forest village well now spawns skeletons
-- Now requires Moog's Structure Lib 4.0.0 or newer
+- Now requires Moog's Structure Lib 4.1.0 or newer
 - Three jungle and swamp village chests now hold loot that suits the house they are in
 
 ---
