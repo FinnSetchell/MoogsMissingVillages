@@ -30,6 +30,6 @@ targets:
     java: 21
     displaySuffix: "[UNIVERSAL]"
   - branch: 1.21-datapack
-    mc: { start: "1.21", end: "26.3" }   # pack.mcmeta declares format 121 (26.3) and every versioned pool range ends at 26.3
+    mc: { start: "1.21", end: "26.4" }   # pack.mcmeta declares format 129 (26.4)
     java: 21
     displaySuffix: "[UNIVERSAL]"
